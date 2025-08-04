@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+## I'm a Quality Specialist with an Animal Health Products company and a graduate student at Northwest Missouri State Unversity pursuing a degree in Data Analytics
+
 <!--
 **cnk77/cnk77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
